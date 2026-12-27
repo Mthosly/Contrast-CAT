@@ -1,0 +1,12 @@
+# 비밀번호, API 키
+.env
+
+# 실행 결과와 대용량 파일
+ref_lib/
+saved_attributions/
+stats/
+*.pkl
+*.pt
+
+# Python 임시 파일
+__pycache__/
